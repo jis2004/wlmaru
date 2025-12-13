@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.73; [4.7.3.0] - 2025-12-14
+- 常用漢字表の字形と異なっていた漢字について合わせるように多数の漢字を変更。Unicode 18以降追加予定の、絵文字、子と井のカタカナ、通過記号ルフィヤとUAEディルハム、幾何学模様（L2/25-126）、数学記号（L2/25-062、L2/25-124）を追加。「硏」などの誤字修正。フラクトゥールの変更。漢字のIVSを複数追加。絵文字修正。など。（※常用漢字変更の対象は「戈非リ六谷父炎八大七凡毛耳比専充矢勺口考老帝」の漢字要素を持つものなどを中心に２００字程度）
+- Changed a number of kanji to match the kanji that were different from Jōyō kanji hyō. Emoji, katakana for "子" and "井", currency symbols Rufiyah and UAE dirham, geometric patterns (L2/25-126), and mathematical symbols (L2/25-062, L2/25-124) will be added after Unicode 18. Corrected typos such as "硏". Fracteur changes. Added multiple kanji IVS. Emoji correction. etc.
+
 ## 4.72; [4.7.2.0] - 2025-04-05
 - インストール時にエラーが出る問題対応、環境によって縦書きになる問題対応、変体仮名の太さ調整、絵文字修正など
 - Fixes issues with errors that occur during installation, fixes issues with vertical writing depending on the environment, adjusts the thickness of variant kana, fixes emoji, etc.
