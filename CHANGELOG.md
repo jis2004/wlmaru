@@ -1,7 +1,11 @@
 # Changelog
 
+## 4.74; [4.7.4.0] - 2026-10-25
+- Unicode18.0追加の絵文字と記号対応、篆書体のうち現代日本でよく使用される文字を追加。常用漢字表の字形と異なっていた漢字について合わせるように漢字を変更。Unicode 19以降追加予定のしろてんと二重句点など追加。「望」などの誤字修正。異体字追加。一部環境やアプリケーションで縦書きで表示できなかったのを修正。一部環境やアプリケーションで異体字が表示できなかったのを修正。縦書きグリフを複数変更。など。
+- Added support for emojis and symbols introduced in Unicode 18.0, as well as additional characters from the seal script style that are frequently used in modern Japan. Updated specific kanji forms to align with the Jōyō Kanji list. Included characters such as the WHITE IDEOGRAPHIC COMMA and DOUBLE IDEOGRAPHIC FULL STOP for addition in Unicode 19 or later. Corrected errors in characters such as "望" and added various variant forms. Resolved issues where certain characters failed to display correctly in vertical text layouts within specific environments or applications. Updated several glyphs designed for vertical writing. etc.
+
 ## 4.73; [4.7.3.0] - 2025-12-14
-- 常用漢字表の字形と異なっていた漢字について合わせるように多数の漢字を変更。Unicode 18以降追加予定の、絵文字、子と井のカタカナ、通過記号ルフィヤとUAEディルハム、幾何学模様（L2/25-126）、数学記号（L2/25-062、L2/25-124）を追加。「硏」などの誤字修正。フラクトゥールの変更。漢字のIVSを複数追加。絵文字修正。など。（※常用漢字変更の対象は「戈非リ六谷父炎八大七凡毛耳比専充矢勺口考老帝」の漢字要素を持つものなどを中心に２００字程度）
+- 常用漢字表の字形と異なっていた漢字について合わせるように多数の漢字を変更。Unicode 18以降追加予定の、絵文字、子と井のカタカナ、通貨記号ルフィヤとUAEディルハム、幾何学模様（L2/25-126）、数学記号（L2/25-062、L2/25-124）を追加。「硏」などの誤字修正。フラクトゥールの変更。漢字のIVSを複数追加。絵文字修正。など。（※常用漢字変更の対象は「戈非リ六谷父炎八大七凡毛耳比専充矢勺口考老帝」の漢字要素を持つものなどを中心に２００字程度）
 - Changed a number of kanji to match the kanji that were different from Jōyō kanji hyō. Emoji, katakana for "子" and "井", currency symbols Rufiyah and UAE dirham, geometric patterns (L2/25-126), and mathematical symbols (L2/25-062, L2/25-124) will be added after Unicode 18. Corrected typos such as "硏". Fracteur changes. Added multiple kanji IVS. Emoji correction. etc.
 
 ## 4.72; [4.7.2.0] - 2025-04-05
@@ -9,7 +13,7 @@
 - Fixes issues with errors that occur during installation, fixes issues with vertical writing depending on the environment, adjusts the thickness of variant kana, fixes emoji, etc.
 
 ## 4.71; [4.7.1.0] - 2025-03-20
-- Unicode17,0追加予定の絵文字追加、IVSでのCJK互換漢字対応、IVSのAdobeJapan1でのJIS2000文字への切り替え対応、カタカナやアルファベットと部首を組み合わせた文字追加、タイ文字、友引・赤口記号、追加錬金術記号、legacy computing記号、沿ドニエストルルーブル記号、サウジアラビアリヤル記号など追加、絵文字や漢字など変更など
+- Unicode17.0追加予定の絵文字追加、IVSでのCJK互換漢字対応、IVSのAdobeJapan1でのJIS2000文字への切り替え対応、カタカナやアルファベットと部首を組み合わせた文字追加、タイ文字、友引・赤口記号、追加錬金術記号、legacy computing記号、沿ドニエストルルーブル記号、サウジアラビアリヤル記号など追加、絵文字や漢字など変更など
 - Emojis to be added to Unicode17.0, CJK compatible kanji support in IVS, IVS support for switching to JIS2000 characters in AdobeJapan1, addition of characters combining katakana and alphabet with radicals, Thai characters, Tomobiki and Shakko symbols, additional alchemy symbols, legacy computing symbols, Transnistrian ruble symbol, Saudi Arabian riyal symbol, etc., changes to emojis, kanji, etc.
 
 ## 4.70; [4.7.0.0] - 2024-01-28

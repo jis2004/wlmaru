@@ -11,7 +11,7 @@
 * このフォントの再配布も可能です。
 * Unicode形式は、Mac OS XやWindows2000、XP、Vista、7、8、10、11で使用できます。
 * ARIBの文字を追加した形式も公開しました。
-* Unicode 17.0までの携帯電話の絵文字など様々な絵文字と記号を追加した形式も公開しました。
+* Unicode 18.0までの携帯電話の絵文字など様々な絵文字と記号を追加した形式も公開しました。
 * 和田研細丸ゴシックはW1相当の太さですが、和田研中丸ゴシック2004は通常のフォントの太さであるW3相当の太さのフォントです。
 
 ## 使用条件
@@ -48,9 +48,9 @@ Public Domain
 * 他のフォントと一緒に使うと多少上に文字がくると思います。
 * 等幅フォントバージョンは1バイト文字は半角、2バイト文字は全角になっています。縦書きフォントとしてはこちらの方が良いかもしれません。
 * ARIB追加版はJIS X 0213:2004 第１水準〜第４水準、ARIB漢字と記号を含みます。ARIB外字のマッピングはARIB STD-B24のUnicode実装仕様とUnicode 5.2のダブルマッピングです。〔☃の文字が包摂分離のため他のバージョンと異なります〕
-* 携帯絵文字版はJIS X 0213:2004 第１水準〜第４水準、ARIB漢字と記号、機種依存文字、Unicode 6.0に含まれる携帯電話の絵文字などのUnicode 17.0までの絵文字や記号類を含みます。
+* 携帯絵文字版はJIS X 0213:2004 第１水準〜第４水準、ARIB漢字と記号、機種依存文字、Unicode 6.0に含まれる携帯電話の絵文字などのUnicode 18.0までの絵文字や記号類を含みます。
 
-## 絵文字版サポート文字種（Unicode 17.0ブロック）
+## 絵文字版サポート文字種（Unicode 18.0ブロック）
 ◎：全て、○多く含む、△：一部のみ 
 |RANGE|NAME|◎|
 |:----|:----|:----|
@@ -132,6 +132,7 @@ Public Domain
 |U+1D300-1D35F|Tai Xuan Jing Symbols|◎|
 |U+1D360-1D37F|Counting Rod Numerals|◎|
 |U+1D400-1D7FF|Mathematical Alphanumeric Symbols|◎|
+|U+1DB00-1DBFF|Miscellaneous Symbols and Arrows Extended|◎|
 |U+1EE00-1EEFF|Arabic Mathematical Alphabetic Symbols|◎|
 |U+1F000-1F02F|Mahjong Tiles|◎|
 |U+1F030-1F09F|Domino Tiles|◎|
@@ -152,6 +153,7 @@ Public Domain
 |U+2A700-2B73F|CJK Unified Ideographs Extension C|△|
 |U+2B740-2B81F|CJK Unified Ideographs Extension D|△|
 |U+2F800-2FA1F|CJK Compatibility Ideographs Supplement|△|
+|U+3D000-3FC3F|Seal|△|
 |U+E0000-E007F|Tags|◎|
 
 ## Created by

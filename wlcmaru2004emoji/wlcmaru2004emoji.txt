@@ -1,5 +1,5 @@
 $BOBED8&Cf4]%4%7%C%/(B2004$B3(J8;z!J(BUnicode$BHG!K!JEyI}%U%)%s%H!K(B
-$B%P!<%8%g%s(B 4.73; 4.7.3.0
+$B%P!<%8%g%s(B 4.74; 4.7.4.0
 
 $B!{35MW(B
 $B$3$N%U%)%s%H$O(Bftp.ipl.t.u-tokyo.ac.jp$B$GL5=~8x3+$5$l$F$$$k!VOBED8&!W$,@)(B
@@ -13,7 +13,8 @@ Unicode$B%U%)!<%^%C%H$KJQ49$7$?OBED8&:Y4]%4%7%C%/(B20044$B%U%)%s%H$K(BARIB$
 
 Windows 2000$B!"(BWindows XP$B!"(BWindows Vista$B!"(BWindows 7$B!"(BWindows 8$B!"(B
 Windows 10$B!"(BWindows 11$B!"(BMac OS X$B$G;H$($k$H$*$b$$$^$9!#(B 
-UNIX$B$d(BLinux$B$N(BOS$B$d(BAndroid$B$J$I$N%b%P%$%k(BOS$B$J$I$G$b;H$($k$h$&$G$9!#(B
+UNIX$B$d(BLinux$B$N(BOS$B$d(BAndroid$B$J$I$N%b%P%$%k(BOS$B$J$I$G$b;H$($^$9!#(B
+iOS$B$G$O(BFontcase$B$J$I$r;HMQ$7$F%$%s%9%H!<%k$9$k$3$H$G;H$($^$9!#(B
 
 $B$3$N%U%)%s%H$K$h$j=PNO$5$l$kJ8;z$d5-9f$O2hA|!"=PHGJ*!"@=IJEy$N>&MQ!"Hs>&(B
 $BMQ$K4X$o$i$:<+M3$KMxMQ$G$-$^$9!#(B
@@ -41,6 +42,15 @@ wlcmaru2004emoji.ttf$B$r%I%i%C%0!u%I%m%C%W$7$F$b%$%s%9%H!<%k$G$-$^$9!K(B
 $B%U%)%s%H%U%!%$%k$r3+$$$?8e!"!V%U%)%s%H$r%$%s%9%H!<%k!W%\%?%s$r2!$7$F$/$@(B
 $B$5$$!#(B
 
+$B!&(BiOS$B$N>l9g(B
+Fontcase$B$r(BAppStore$B$+$i%$%s%9%H!<%k$7$^$9!#(B
+$B5/F08e(BImport$B$r%?%C%W$7$3$N%U%)%s%H$rA*Br$7$^$9!#(B
+Install$B$r%?%C%W$7(BDownload Fonts$B$r%?%C%W$7!"5v2D$r%?%C%W$7!"JD$8$k$r(B
+$B%?%C%W$7$^$9!#(B
+iOS$B$N@_Dj%"%W%j$r3+$-%@%&%s%m!<%I:Q$_$N%W%m%U%!%$%k$r%?%C%W$7!"%$%s%9%H!<(B
+$B%k$r%?%C%W$7$^$9!#(B
+$B%Q%9$rF~NO8e!"%$%s%9%H!<%k$r%?%C%W$7!"%$%s%9%H!<%k$r%?%C%W$7$^$9!#(B
+
 $B!{>pJs(B
 $B%U%)%s%HL>>N!JF|K\8l!K(B
 	$BOBED8&Cf4]%4%7%C%/(B2004$B3(J8;z(B
@@ -55,19 +65,19 @@ wlcmaru2004emoji.ttf$B$r%I%i%C%0!u%I%m%C%W$7$F$b%$%s%9%H!<%k$G$-$^$9!K(B
 $B%U%)%s%H7A<0(B
 	$BEyI}(B
 $B%U%)%s%H%U%)!<%^%C%H(B
-	Unicode 17.0.0
+	Unicode 18.0.0
 $B%U%)%s%H%P!<%8%g%s(B
-	4.73; 4.7.3.0
+	4.74; 4.7.4.0
 $B=iHG8x3+F|(B
 	2010/11/14
 $B$3$N%P!<%8%g%s$N8x3+F|(B
-	2025/12/14
+	2026/10/25
 $BF0:n4D6-(B
 	Windows2000$B!$(BXP$B!$(BVista$B!$(B7$B!$#8!$(B10$B!"(B11$B!"(BMac OS X$B$J$I(B
 $BFbMF(B
 	JIS X 0213:2004 $BBh#1?e=`!ABh#4?e=`!"(BARIB$B4A;z$H5-9f!"(BWindows$B$H(BMac$B$N5!<o(B
 	$B0MB8J8;z!"(Bi-mode$B!"(BEZWeb$B!"(BSoftbank$B$N3(J8;z$N$&$A(BUnicode 6.0.0$B$K<}O?$5$l$?(B
-	$BJ8;z!"(BUnicode 17.0$B$N3(J8;z$d5-9fN`(B
+	$BJ8;z!"(BUnicode 18.0$B$N3(J8;z$d5-9fN`(B
 	ARIB$B30;z$N%^%C%T%s%0$O(BARIB STD-B24$B$N(BUnicode$B<BAu;EMM$H(BUnicode 5.2
 	$B$N%@%V%k%^%C%T%s%0$G$9!#(B
 
