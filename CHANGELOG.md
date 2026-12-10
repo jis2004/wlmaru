@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.75; [4.7.5.0] - 2026-12-11
+- Unicode19.0追加予定の絵文字と記号対応。常用漢字表・人名用漢字、表外漢字字体表の字形と異なっていた漢字について合わせるように漢字を変更。「陝」などの誤字修正。異体字追加。縦書きグリフについて多く修正。破損したグリフの修正。記号などの修正。フォントフォーマットの不具合修正。など。
+- Includes support for emojis and symbols slated for addition in Unicode 19.0. Kanji characters have been updated to align with the glyph forms specified in the Jōyō Kanji list, the list of kanji for personal names, and the table of kanji forms outside the standard set. Corrected miswritten characters (such as "陝"). Added variant character forms. Implemented numerous fixes for vertical-writing glyphs. Repaired corrupted glyphs. Adjusted various symbols and other elements. Resolved issues related to the font format. And more.
+
 ## 4.74; [4.7.4.0] - 2026-10-25
 - Unicode18.0追加の絵文字と記号対応、篆書体のうち現代日本でよく使用される文字を追加。常用漢字表の字形と異なっていた漢字について合わせるように漢字を変更。Unicode 19以降追加予定のしろてんと二重句点など追加。「望」などの誤字修正。異体字追加。一部環境やアプリケーションで縦書きで表示できなかったのを修正。一部環境やアプリケーションで異体字が表示できなかったのを修正。縦書きグリフを複数変更。など。
 - Added support for emojis and symbols introduced in Unicode 18.0, as well as additional characters from the seal script style that are frequently used in modern Japan. Updated specific kanji forms to align with the Jōyō Kanji list. Included characters such as the WHITE IDEOGRAPHIC COMMA and DOUBLE IDEOGRAPHIC FULL STOP for addition in Unicode 19 or later. Corrected errors in characters such as "望" and added various variant forms. Resolved issues where certain characters failed to display correctly in vertical text layouts within specific environments or applications. Updated several glyphs designed for vertical writing. etc.

@@ -67,17 +67,17 @@ iOSの設定アプリを開きダウンロード済みのプロファイルをタップし、インストー
 フォントフォーマット
 	Unicode 18.0.0
 フォントバージョン
-	4.74; 4.7.4.0
+	4.75; 4.7.5.0
 初版公開日
 	2010/11/27
 このバージョンの公開日
-	2026/10/25
+	2026/12/11
 動作環境
-	Windows2000，XP，Vista，7，８，10、11、Mac OS Xなど
+	Windows2000，XP，Vista，7，８，10、11、Mac OS X、iOS、Androidなど
 内容
 	JIS X 0213:2004 第１水準～第４水準、ARIB漢字と記号、WindowsとMacの機種
 	依存文字、i-mode、EZWeb、Softbankの絵文字のうちUnicode 6.0.0に収録された
-	文字、Unicode 18.0の絵文字や記号類
+	文字、Unicode 18.0の絵文字や記号類など
 	ARIB外字のマッピングはARIB STD-B24のUnicode実装仕様とUnicode 5.2
 	のダブルマッピングです。
 
@@ -99,4 +99,4 @@ iOSの設定アプリを開きダウンロード済みのプロファイルをタップし、インストー
 何かありましたら希土類元素レアアース宛てに連絡をお願いします。
 kidoruigenso@gmail.com
 https://sourceforge.net/p/jis2004/wiki/
-
+https://github.com/jis2004/wlmaru
